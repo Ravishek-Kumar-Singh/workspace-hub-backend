@@ -29,7 +29,7 @@ import java.util.Map;
 import org.springframework.web.bind.annotation.CrossOrigin;
 // ... your other imports ...
 
-@CrossOrigin(origins = "http://localhost:5173") // Add this line!
+@CrossOrigin(origins = "*") // Add this line!
 @RestController
 
 @RequestMapping("/api/auth")
